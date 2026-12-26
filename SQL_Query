@@ -1,0 +1,8 @@
+SELECT m.id, m.name, COALESCE(SUM(p.quantity), 0) AS quantity
+FROM meals m
+LEFT JOIN preorders p
+ON m.id = p.meal_id
+AND p.status = 'OPEN'
+AND p.order_date = :chosen_date
+GROUP BY m.id, m.name
+ORDER BY m.id;
