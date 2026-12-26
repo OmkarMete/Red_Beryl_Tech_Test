@@ -1,0 +1,18 @@
+//        Scenario: a cafeteria takes meal preorders 
+        //calculates pricing with simple discount rule 
+        //and allow quantity edits while order remains open
+        //Co1 1) java 17 records
+        //2)int quantity & unitcents
+        //long gross
+        //long discount
+        //long payable
+        
+            // impl static price i.e priceOrder(List<line>)
+    //input i.e quantity > 0 and unitcent >=0
+//    Gross is Sum of quantity * unitcents
+//    if gross>=1000 cent => 10% disc (round down to whlole cent otherwise discount = 0
+
+ 
+//6)payable = gross - dicsount
+    
+//    priceOrder(ListOf(new Line(2,3000),new Line(1,4100))) => price(10100,1010,9090
